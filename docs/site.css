@@ -22,3 +22,18 @@ p{color:#bfc1d1;line-height:1.65}.hero p{max-width:490px;font-size:19px;margin:0
 #guia h3{margin-top:10px}
 #guia a{color:#c0aaff;text-decoration:underline}
 @media(max-width:950px){#guia ol{grid-template-columns:1fr;gap:18px}#guia{padding:50px 0}#funciones>a{grid-row:1}}
+
+#celular{padding:70px 0;border-bottom:1px solid #ffffff18}
+#celular>p{max-width:82ch}
+#celular strong{color:#f4f1ff}
+.mobile-list{margin:32px 0 20px;border-top:1px solid #ffffff20}
+.mobile-list summary{display:flex;align-items:center;gap:16px;font-size:clamp(16px,2vw,21px)}
+.mobile-list summary span{color:#bdaaff;font-size:13px;min-width:68px}
+.mobile-list details:first-child span{color:#65e4cb}
+.mobile-list summary:after{margin-left:auto}
+.mobile-list details>div{display:grid;grid-template-columns:1fr 380px;gap:8%;margin:20px 6% 6px 84px;align-items:center}
+.mobile-list img{width:100%;max-width:368px;max-height:485px;object-fit:contain;border-radius:14px}
+.mobile-list a{cursor:zoom-in}
+.privacy{font-size:14px}
+@media(max-width:1090px) and (min-width:801px){header .wrap{width:96%;font-size:12px}header img{width:138px}nav{gap:12px}.support{padding:10px}}
+@media(max-width:900px){.mobile-list details>div{grid-template-columns:1fr;margin:8px 0;gap:10px}.mobile-list summary{gap:6px}.mobile-list summary span{font-size:12px;min-width:60px}}
