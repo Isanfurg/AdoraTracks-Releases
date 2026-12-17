@@ -1,6 +1,6 @@
 # AdoraTracks 0.3.1 · Windows x64
 
-[Visitar AdoraTracks y probar la demo interactiva](https://isanfurg.github.io/AdoraTracks-Releases/)
+[Visitar la página oficial de AdoraTracks](https://isanfurg.github.io/AdoraTracks-Releases/)
 
 Reproduce pistas separadas, organiza el repertorio y proyecta letras desde un mismo equipo. Esta edición es gratuita, sin cuenta, sin activación y sin límite de canciones impuesto por la aplicación. Puedes ensayar y reproducir sin conexión a internet.
 
