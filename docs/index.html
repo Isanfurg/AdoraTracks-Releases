@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AdoraTracks · Secuencias multipista para iglesias</title>
+<meta name="description" content="Mezcla pistas, organiza canciones y proyecta letras con AdoraTracks. Gratis para Windows, sin cuentas ni suscripciones.">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="site.css">
+<meta property="og:title" content="AdoraTracks · Secuencias para tu iglesia"><meta property="og:image" content="https://isanfurg.github.io/AdoraTracks-Releases/share.jpg"><meta property="og:description" content="Prueba la demo multipista y descarga AdoraTracks gratis para Windows."></head><body id="inicio">
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg"><symbol id="win" viewBox="0 0 20 20"><path fill="currentColor" d="M1 1h8.4v8.4H1zm9.6 0H19v8.4h-8.4zM1 10.6h8.4V19H1zm9.6 0H19V19h-8.4z"/></symbol><symbol id="heart" viewBox="0 0 24 24"><path d="M12 21 3 12C-3 4 7 0 12 6c5-6 15-2 9 6Z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol></svg>
+<header><div class="wrap"><a href="#inicio"><img src="logo.png" alt="AdoraTracks"></a>
+<nav id="links"><a href="#demo">Demo</a><a href="#funciones">Funciones</a><a href="#preguntas">Preguntas frecuentes</a></nav>
+<a class="support" href="https://ko-fi.com/isanfurg/tip" target="_blank" rel="noopener"><svg><use href="#heart"/></svg>Apoyar en Ko-fi</a>
+<button id="menu" aria-expanded="false" aria-controls="links" aria-label="Menú">☰</button></div></header>
+<main>
+<section class="hero"><div class="wrap">
+<div class="tag"><i></i>100 % gratis <span>·</span> Sin suscripciones</div>
+<h1>Secuencias para<br><em>tu iglesia.</em></h1>
+<p>Mezcla tus pistas, sincroniza letras y comparte acordes con tu equipo de alabanza. Todo desde un solo lugar.</p>
+<div class="actions"><a class="primary" href="https://github.com/Isanfurg/AdoraTracks-Releases/releases/download/v0.3.1/AdoraTracks-0.3.1-Windows-x64.exe"><svg><use href="#win"/></svg>Descargar para Windows</a>
+<a class="secondary" href="#demo"><svg viewBox="0 0 24 24"><path d="M6 4L20 12 6 20Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Probar demo</a></div>
+<small>Windows 10 y 11 · 64 bits <span>•</span> Versión 0.3.1</small>
+</div></section>
+<section id="demo" class="wrap">
+<div class="transport"><button id="play" aria-label="Reproducir demo"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M6 3L21 12 6 21Z"/></svg></button>
+<div><strong>Canto de muestra</strong><small>Demo interactiva</small></div>
+<input id="seek" type="range" aria-label="Posición en segundos" min="0" max="32" step=".01" value="0"><time>0:00 <span>/ 0:32</span></time>
+<button id="reset" aria-label="Restablecer mezcla" title="Restablecer mezcla">↺</button></div>
+<div id="tracks"></div><p id="hint" role="status">Pulsa ▶ para escuchar. Usa M para silenciar una pista y S para escucharla sola.</p>
+</section>
+<section id="funciones" class="wrap block"><div><label>FUNCIONES</label><h2>Del ensayo al culto.</h2>
+<h3>Prepara el repertorio</h3><p>Ordena tus canciones sin límite, cambia el tono y ajusta el volumen de cada instrumento.</p>
+<h3>Comparte los acordes</h3><p>Genera sugerencias desde el audio y revísalas antes de tocar. Tu banda puede seguir la letra y los acordes desde el celular con un QR.</p>
+<h3>Proyecta en una segunda pantalla</h3><p>Muestra letras sincronizadas, imágenes y versículos mientras controlas la mezcla desde tu PC.</p>
+<a href="https://github.com/Isanfurg/AdoraTracks-Releases#readme">Leer la guía completa ↗</a></div>
+<a href="preview.png" target="_blank"><img loading="lazy" src="preview.png" alt="Ampliar captura del mezclador de AdoraTracks con el repertorio y los canales de instrumentos"></a></section>
+<section id="preguntas" class="wrap block"><div><label>ANTES DE EMPEZAR</label><h2>Preguntas frecuentes</h2></div><div>
+<details><summary>¿Es realmente gratis?</summary><p>Sí. Todas las funciones están disponibles sin registro, sin suscripción y sin límite fijo de canciones. Los <a href="https://ko-fi.com/isanfurg/tip">aportes en Ko-fi</a> son voluntarios.</p></details>
+<details><summary>¿Incluye canciones?</summary><p>El instalador trae una canción de muestra. Para usar tus propias secuencias, guarda las pistas de cada canción en una carpeta y ábrela desde Ajustes → Proyecto.</p></details>
+<details><summary>¿Necesito internet para tocar?</summary><p>Puedes reproducir tus archivos sin internet. Para el control móvil y la vista de músicos, conecta el PC y los celulares a la misma red privada.</p></details>
+<details><summary>¿Cómo lo instalo? ¿Funciona en Mac?</summary><p>La versión actual es para Windows 10 y 11 de 64 bits. Descarga el instalador y sigue sus indicaciones. El archivo no tiene firma digital. Puedes comprobar su suma SHA-256 en <a href="https://github.com/Isanfurg/AdoraTracks-Releases/releases/tag/v0.3.1">GitHub</a>. Aún no hay versión para macOS.</p></details>
+</div></section></main>
+<footer class="wrap"><a href="#inicio"><img src="logo.png" alt="AdoraTracks"></a><small>Creado para servir. Disponible para todos.</small><a href="https://ko-fi.com/isanfurg/tip"><svg><use href="#heart"/></svg>Apoyar en Ko-fi</a></footer>
+<script src="audio.js" defer></script><script src="demo.js" defer></script></body></html>
+
