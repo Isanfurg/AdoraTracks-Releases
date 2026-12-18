@@ -1,14 +1,18 @@
-# AdoraTracks 0.3.1 · Windows x64
+# AdoraTracks 0.3.2 · Windows x64
 
 [Visitar la página oficial de AdoraTracks](https://isanfurg.github.io/AdoraTracks-Releases/)
 
-Reproduce pistas separadas, organiza el repertorio y proyecta letras desde un mismo equipo. Esta edición es gratuita, sin cuenta, sin activación y sin límite de canciones impuesto por la aplicación. Puedes ensayar y reproducir sin conexión a internet.
+Reproduce pistas separadas, organiza el repertorio y proyecta letras desde un mismo equipo. Funciona sin cuenta, sin activación y sin límite de canciones impuesto por la aplicación. Puedes ensayar y reproducir sin conexión a internet.
 
-[Descargar AdoraTracks 0.3.1 para Windows x64](https://github.com/Isanfurg/AdoraTracks-Releases/releases/download/v0.3.1/AdoraTracks-0.3.1-Windows-x64.exe)
+[Descargar AdoraTracks 0.3.2 para Windows x64](https://github.com/Isanfurg/AdoraTracks-Releases/releases/download/v0.3.2/AdoraTracks-0.3.2-Windows-x64.exe)
+
+## Licencia de uso
+
+Gratis para uso personal no comercial e iglesias sin fines de lucro. Otros usos requieren autorización previa por escrito. AdoraTracks es de código cerrado. [Leer la licencia](https://isanfurg.github.io/AdoraTracks-Releases/LICENCIA.txt) · [Solicitar permiso](https://github.com/Isanfurg/AdoraTracks-Releases/issues)
 
 ## Ayúdanos a seguir sirviendo
 
-AdoraTracks es y seguirá siendo **100 % gratuito**. Si ha sido de bendición para tu iglesia, puedes [apoyar su desarrollo en Ko-fi](https://ko-fi.com/isanfurg/tip). También puedes ir a **Ajustes → Apoyar**. Tú eliges el monto y confirmas el aporte en Ko-fi. Todas las funciones están disponibles sin aportar.
+Si ha sido de bendición para tu iglesia, puedes [apoyar su desarrollo en Ko-fi](https://ko-fi.com/isanfurg/tip). También puedes ir a **Ajustes → Apoyar**. Tú eliges el monto y confirmas el aporte en Ko-fi. Todas las funciones están disponibles sin aportar.
 
 ## Acordes para la banda
 
@@ -42,7 +46,7 @@ Usa las flechas del mezclador o la barra horizontal para recorrer los canales. E
 
 ## Instalación
 
-1. En Windows 10 u 11 de 64 bits, abre AdoraTracks-0.3.1-Windows-x64.exe. El instalador añade AdoraTracks al menú Inicio y permite elegir si quieres un acceso en el escritorio.
+1. En Windows 10 u 11 de 64 bits, abre AdoraTracks-0.3.2-Windows-x64.exe. El instalador añade AdoraTracks al menú Inicio y permite elegir si quieres un acceso en el escritorio.
 2. Si Windows indica que falta WebView2, instala el [Runtime Evergreen de Microsoft](https://developer.microsoft.com/microsoft-edge/webview2/) y vuelve a abrir la aplicación. El instalador de AdoraTracks no descarga programas adicionales.
 3. En Inicio → AdoraTracks Go, abre **Canción de muestra**. En AdoraTracks pulsa **Cargar carpeta** y selecciona esa carpeta. También puedes pegar esta ruta en el selector de carpetas de Windows.
 

@@ -1,0 +1,24 @@
+﻿LICENCIA DE USO DE ADORATRACKS
+Edición 0.3.2 | © 2026 Isanfurg
+
+1. Uso permitido
+Se concede una licencia gratuita, no exclusiva e intransferible para descargar, instalar y ejecutar AdoraTracks en cualquier país, sin límite de equipos ni de tiempo para esta versión, exclusivamente para:
+
+- Uso personal sin fines comerciales.
+- Uso de iglesias sin fines de lucro en sus propias actividades, incluidos ensayos, cultos y reuniones.
+
+Todas las funciones están incluidas. Los aportes son voluntarios y no amplían los permisos de esta licencia.
+
+2. Otros usos
+Cualquier otro uso, incluido el uso comercial, la prestación de servicios remunerados con la aplicación, su reventa, modificación, redistribución o sublicencia, requiere autorización previa y escrita del titular, salvo los derechos que otorgue la ley aplicable. Puedes compartir libremente el enlace oficial de descarga.
+
+Para solicitar permiso, abre una solicitud en:
+https://github.com/Isanfurg/AdoraTracks-Releases/issues
+Las solicitudes son públicas. No incluyas información privada.
+
+3. Código y contenidos
+AdoraTracks es software de código cerrado. Esta licencia no concede acceso al código fuente propio ni transfiere su titularidad. Se reservan los derechos no concedidos expresamente.
+
+Los componentes de terceros mantienen sus propias licencias y permisos, que prevalecen para dichos componentes. Consulta TERCEROS.txt y SoundTouchJS.zip en la carpeta de instalación.
+
+Esta licencia no otorga derechos sobre canciones, letras, imágenes ni otros contenidos que el usuario incorpore o proyecte.
