@@ -1,5 +1,5 @@
 ﻿LICENCIA DE USO DE ADORATRACKS
-Edición 0.3.2 | © 2026 Isanfurg
+Edición 0.4.0 | © 2026 Isanfurg
 
 1. Uso permitido
 Se concede una licencia gratuita, no exclusiva e intransferible para descargar, instalar y ejecutar AdoraTracks en cualquier país, sin límite de equipos ni de tiempo para esta versión, exclusivamente para:
